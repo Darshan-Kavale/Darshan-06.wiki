@@ -43,11 +43,19 @@ docker build -t flask-app . -->build the application (convert to image)
 docker run -p 5000:5000 flask-app --> run in port 5000
 
 Day-3
- ) ssh-keygen
+1) SSHb-keygen
 
 2) Enter a name for the SSH-KEY1 and skip the password
 
-3) ssh i sshkey1 ip172-18-0-16-d1ibsac69qi000ctomcg@direct.labs.play-with-docker.com
+3) SSH sshkey1 ip172-18-0-16-d1ibsac69qi000ctomcg@direct.labs.play-with-docker.com
+
+4)What is Git?
+-->Git is a free and open source distributed version control system used for tracking changes in source code during software development And also called version control system.
+
+5)What is Git-hub?
+-->Website that allows develops to store and manage their code using git And also called version control system.
+
+
 
 
 
