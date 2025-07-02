@@ -42,5 +42,12 @@ if _name_ == "_main_":
 docker build -t flask-app . -->build the application (convert to image)
 docker run -p 5000:5000 flask-app --> run in port 5000
 
+Day-3
+ ) ssh-keygen
+
+2) Enter a name for the SSH-KEY1 and skip the password
+
+3) ssh i sshkey1 ip172-18-0-16-d1ibsac69qi000ctomcg@direct.labs.play-with-docker.com
+
 
 
