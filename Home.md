@@ -1,5 +1,5 @@
-# Welcome to the Darshan-06 wiki!
-# DEVOPs NOTES:-
+Welcome to the Darshan-06 wiki!
+# Day 2
 *Docker* --> Docker is an operating system for containers
 
 mkdir myapp --> Make the directory of myapp
@@ -74,6 +74,20 @@ Virtualization is the process of creating virtual instances of computing resourc
 
 5)Hypervisor
 A hypervisor (also called a virtual machine monitor or VMM) is a software layer that enables the creation and management of virtual machines (VMS ) by allocating physical resources to each VM.
+
+Afternoon Session:-
+docker container rundname nginx-1 p 80:80 nginx
+
+docker container 1s
+
+docker swarm init-advertise-addr=192.168.0.13
+
+docker swarm join-token
+
+SWMTKN-1-621hdy7u66x81s8nnvq45ce7hv665sdntyr5mhv6apsw7t
+
+b2tt-626ezmw641rg04hr67cgoqjk0 192.168.0.13:2377
+ssh-keygen
 
 
 
