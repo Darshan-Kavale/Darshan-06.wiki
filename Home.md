@@ -1,5 +1,5 @@
-Welcome to the Darshan-06 wiki!
-# Day 2
+# Welcome to the Darshan-06 wiki!
+# DEVOPs NOTES:-
 *Docker* --> Docker is an operating system for containers
 
 mkdir myapp --> Make the directory of myapp
