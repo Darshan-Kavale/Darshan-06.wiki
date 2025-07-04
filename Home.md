@@ -1,5 +1,21 @@
 Welcome to the Darshan-06 wiki!
-# Day 2
+# Day 1
+-:Command lines:-
+$sudo -s
+$ls -->Command used to list the files.
+#pwd-->it's used to print current working directory.
+#mousepad-->is used to text file 
+d->directory 
+r->read
+w->write
+X-execute
+#Cat-->another type of text file
+#chmod add u+rwx,g+rwx,o+rwx-->it's used to increase and decrease access of others
+#ls-la
+#mkdir-->make directory 
+#cd-->change directory 
+#cd ..-->go back to directory 
+Day 2
 *Docker* --> Docker is an operating system for containers
 
 mkdir myapp --> Make the directory of myapp
