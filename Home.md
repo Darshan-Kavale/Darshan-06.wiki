@@ -89,6 +89,22 @@ SWMTKN-1-621hdy7u66x81s8nnvq45ce7hv665sdntyr5mhv6apsw7t
 b2tt-626ezmw641rg04hr67cgoqjk0 192.168.0.13:2377
 ssh-keygen
 
+Day-5
+Go to docker hub & login 
+
+docker pull hello-world
+docker images
+docker run hello-world 
+
+Search "busybox" in Docker Hub 
+
+docker pull busybox:1.32.0
+docker images 
+docker run busybox:latest
+
+docker pull elmsln/haxcms
+docker run -p 80:80 elmsln/haxcms
+
 
 
 
