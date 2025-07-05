@@ -1,5 +1,6 @@
 Welcome to the Darshan-06 wiki!
-# Day 1
+# Devops certificate course notes:-
+Day-01
 -:Command lines:-
 $sudo -s
 $ls -->Command used to list the files.
