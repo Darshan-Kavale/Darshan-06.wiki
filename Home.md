@@ -16,7 +16,7 @@ X-execute
 #mkdir-->make directory 
 #cd-->change directory 
 #cd ..-->go back to directory 
-Day 2
+#Day 2
 *Docker* --> Docker is an operating system for containers
 
 mkdir myapp --> Make the directory of myapp
@@ -59,7 +59,7 @@ if _name_ == "_main_":
 docker build -t flask-app . -->build the application (convert to image)
 docker run -p 5000:5000 flask-app --> run in port 5000
 
-Day-3
+#Day-3
 1) SSHb-keygen
 
 2) Enter a name for the SSH-KEY1 and skip the password
@@ -72,7 +72,7 @@ Day-3
 5)What is Git-hub?
 -->Website that allows develops to store and manage their code using git And also called version control system.
 
-Day-4
+#Day-4
 1)Git
 
 Git is a distributed version control system used to track changes in source code during software development. It allows multiple developers to work on a project simultaneously, manage code history, and collaborate efficiently.
@@ -106,7 +106,7 @@ SWMTKN-1-621hdy7u66x81s8nnvq45ce7hv665sdntyr5mhv6apsw7t
 b2tt-626ezmw641rg04hr67cgoqjk0 192.168.0.13:2377
 ssh-keygen
 
-Day-5
+#Day-5
 Go to docker hub & login 
 
 docker pull hello-world
