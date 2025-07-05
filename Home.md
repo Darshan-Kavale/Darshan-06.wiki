@@ -1,6 +1,9 @@
 Welcome to the Darshan-06 wiki!
 # Devops certificate course notes:-
+
+
 Day-01
+
 -:Command lines:-
 $sudo -s
 $ls -->Command used to list the files.
@@ -16,6 +19,8 @@ X-execute
 #mkdir-->make directory 
 #cd-->change directory 
 #cd ..-->go back to directory 
+
+
 #Day 2
 *Docker* --> Docker is an operating system for containers
 
@@ -73,20 +78,17 @@ docker run -p 5000:5000 flask-app --> run in port 5000
 -->Website that allows develops to store and manage their code using git And also called version control system.
 
 #Day-4
-1)Git
 
+1)Git
 Git is a distributed version control system used to track changes in source code during software development. It allows multiple developers to work on a project simultaneously, manage code history, and collaborate efficiently.
 
 2)Docker
-
 Docker is a platform that enables developers to package applications into containers-lightweight, portable, and self-sufficient units that include everything needed to run the application (code, runtime, libraries, etc.).
 
 3)Virtualization
-
 Virtualization is the process of creating virtual instances of computing resources, such as operating systems, servers, or storage, on a single physical hardware system using a hypervisor. 
 
 4)Container
-
   A container is a lightweight, portable, and isolated environment that runs a piece of software and all its dependencies. Unlike virtual machines, containers share the host OS kernel, making them faster and more resource efficient.
 
 5)Hypervisor
@@ -107,6 +109,7 @@ b2tt-626ezmw641rg04hr67cgoqjk0 192.168.0.13:2377
 ssh-keygen
 
 #Day-5
+
 Go to docker hub & login 
 
 docker pull hello-world
