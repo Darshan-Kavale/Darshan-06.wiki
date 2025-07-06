@@ -2,7 +2,7 @@ Welcome to the Darshan-06 wiki!
 # Devops certificate course notes:-
 
 
-Day-01
+#Day-01
 
 -:Command lines:-
 $sudo -s
